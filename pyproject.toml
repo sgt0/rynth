@@ -13,7 +13,7 @@ dependencies = ["vapoursynth>=79"]
 dev = [
     "flexoki-zensical==0.1.1",
     "maturin==1.16.0",
-    "mkdocstrings-python==2.0.11",
+    "mkdocstrings-python==2.0.12",
     "mypy==2.5.0",
     "numpy==2.5.5",
     "pytest==9.2.0",
