@@ -12,7 +12,7 @@ dependencies = ["vapoursynth>=79"]
 [dependency-groups]
 dev = [
     "flexoki-zensical==0.1.1",
-    "maturin==1.16.0",
+    "maturin==1.17.1",
     "mkdocstrings-python==2.0.12",
     "mypy==2.5.0",
     "numpy==2.5.5",
@@ -22,7 +22,7 @@ dev = [
 ]
 
 [build-system]
-requires = ["maturin>=1.16.0,<2"]
+requires = ["maturin>=1.17.1,<2"]
 build-backend = "maturin"
 
 [tool.basedpyright]
