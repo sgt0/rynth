@@ -18,7 +18,7 @@ dev = [
     "numpy==2.6.0",
     "pytest==9.2.0",
     "ruff==0.17.8",
-    "zensical==0.1.8",
+    "zensical==0.1.9",
 ]
 
 [build-system]
